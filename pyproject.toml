@@ -1,0 +1,10 @@
+[project]
+name = "ha-wled-visualizer-core"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["aiohttp>=3.12,<4"]
+[project.optional-dependencies]
+test = ["pytest>=8"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
